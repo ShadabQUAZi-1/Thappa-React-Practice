@@ -1,0 +1,31 @@
+
+
+*{margin: 0;
+box-sizing: border-box;
+  padding: 0;}
+
+  .heading{
+    color: brown;
+    text-align: center;
+    font-weight: bold;
+    text-shadow: 1px 2px 3px rgba(0, 38, 175, 0.899);
+    margin: 20px;
+    text-transform:uppercase;
+    font-family: 'Metal Mania', cursive;
+  }
+
+  .imgdiv {
+display: flex;
+place-items: center;
+justify-content: center;
+    
+  }
+.shopping {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+button:is(:hover, :focus) {
+  background-color: black;
+  color: white;
+}
